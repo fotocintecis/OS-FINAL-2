@@ -1,0 +1,12 @@
+***SIMULATION FINISHES***
+***Process Execution***
+0 0 0 1 1 1 2 2 2 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 1 1 1 1 1 3 3 3 3 3 3 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 2 2 2 2 3 3 3 3 3 3 3 3 3 3 3 0 0 0 0 0 0 2 -1 -1 -1 -1 -1 2 2 2 2 2 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 2 2 2 
+***Performance Indicators***
+Total execution cycles: 113
+CPU Utilization: 0.9557522123893806
+Throughput: 0.035398230088495575
+Average Turnaround Time: 80.75
+Average Waiting Time: 47.0
+Average Context Switches (solo Gantt): 3.75
+Average Context Switches (completo): 3.75
+Average Response Time: 0.5
